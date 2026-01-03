@@ -11,7 +11,7 @@ const handleGetTinyURLButton = async () => {
     return;
   }
 
-  const apiEndPoint = "http://127.0.0.1:3000/short-url";
+  const apiEndPoint = "http://127.0.0.1:3000/store-short-url";
 
   const dataPayLoad = {
     keyName: originalUrl,
