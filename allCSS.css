@@ -1,0 +1,26 @@
+#usernameID {
+  margin: 10px;
+}
+#passwordID {
+  margin: 10px;
+}
+
+#username {
+  width: 250px;
+  height: 30px;
+  border-radius: 8px;
+  padding: 10px;
+}
+#password {
+  width: 250px;
+  height: 30px;
+  border-radius: 8px;
+  padding: 10px;
+}
+#login {
+  height: 50px;
+  width: 100px;
+  border-radius: 10px;
+  margin: 10px;
+  background-color: wheat;
+}
